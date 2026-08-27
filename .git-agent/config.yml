@@ -1,0 +1,15 @@
+scopes:
+    - name: app
+      description: CLI and TUI interface in apps/; handles user interaction, terminal UI, and CLI commands
+    - name: core
+      description: Agent logic and runtime in packages/agent-core/; covers core orchestration, memory, and tool execution
+    - name: plugin
+      description: Plugin management and marketplace logic in plugins/; does not cover agent-core tool integrations
+    - name: sdk
+      description: Node SDK and RPC communication in packages/node-sdk/; provides interface for external tools and apps
+    - name: vis
+      description: Visualization and session management web/server app in apps/vis/
+    - name: kaos
+      description: System integration and shell execution utilities in packages/kaos/
+    - name: kosong
+      description: LLM provider adapters and generation engine in packages/kosong/
