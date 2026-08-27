@@ -141,6 +141,7 @@ export class MemoryTool implements BuiltinTool<MemoryInput> {
     const validated = parsed.data;
     return {
       description: describeOperation(validated),
+      approvalRule: this.name,
       execute: () => this.execute(validated),
     };
   }

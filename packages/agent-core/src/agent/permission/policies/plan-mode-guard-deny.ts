@@ -51,7 +51,7 @@ export class PlanModeGuardDenyPermissionPolicy implements PermissionPolicy {
 
 function readOperationField(args: unknown): string | undefined {
   if (args === null || typeof args !== 'object') return undefined;
-  const value = (args as Record<string, unknown>).operation;
+  const value = (args as Record<string, unknown>)['operation'];
   return typeof value === 'string' ? value : undefined;
 }
 
